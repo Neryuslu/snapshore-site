@@ -1,2 +1,3 @@
-# snapshore-site
-Website of the game Snapshore
+# Snapshore
+
+Website of the game Snapshore: https://neryuslu.github.io/snapshore-site/
