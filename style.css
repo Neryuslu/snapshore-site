@@ -72,6 +72,7 @@ background:linear-gradient(#fff,#fff) 0 0/var(--k) var(--l),linear-gradient(#fff
 .sign h2{font-size:clamp(28px,3.2vw,40px)}
 .bye{position:relative;display:flex;justify-content:center;align-items:end;--s:3;padding:0 10px}
 footer{background:#50417a;color:#fff;text-align:center;padding:18px 20px 30px;position:relative}footer a{color:#fff}
+.channels{display:flex;flex-wrap:wrap;gap:10px}.channels .btn{padding-inline:16px}.channels a{display:inline-flex;align-items:center;gap:9px}.follow{font-weight:800;margin:24px 0 12px}footer .channels{justify-content:center;gap:4px 26px;margin:0 0 8px}footer .channels a{padding:8px 0}
 
 /* privacy and support */
 .top{position:relative;overflow:hidden;background:linear-gradient(#7ad0ff,#e8f8ff);padding:36px 24px 0;--s:3}.top>*,.text{max-width:760px;margin-inline:auto}
