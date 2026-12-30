@@ -6,7 +6,6 @@
 @media(max-width:1000px){:root{--s:3}}@media(max-width:600px){:root{--s:2}}
 *{box-sizing:border-box;min-width:0}html{color-scheme:light;-webkit-text-size-adjust:100%}
 body{margin:0;background:#7ad0ff;color:var(--ink);font:600 18px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
-html.js [data-l]{display:none}html.js[data-lang=en] [data-l=en],html.js[data-lang=de] [data-l=de],html.js[data-lang=fr] [data-l=fr],html.js[data-lang=es] [data-l=es]{display:block}
 a{color:#0c5f7a;text-underline-offset:3px}:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}b{font-weight:800}
 h1,h2{font-weight:800;line-height:1.08;text-wrap:balance;margin:0}p{margin:14px 0 0;text-wrap:pretty}img{display:block;max-width:100%;height:auto}[hidden]{display:none!important}
 h2{font-size:clamp(32px,4.4vw,52px)}
@@ -15,7 +14,7 @@ h2{font-size:clamp(32px,4.4vw,52px)}
 header a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;font-weight:800}header a:hover,header a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
 .bar{max-width:1240px;margin:auto;padding:10px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:0 28px}
 header .logo{font:700 32px/1 "Pixelify Sans",Nunito,sans-serif;margin-right:auto}header .logo:hover{text-decoration:none}
-header nav{display:flex;flex-wrap:wrap;gap:0 20px}html.js header nav[data-l]{display:none}html.js[data-lang=en] nav[data-l=en],html.js[data-lang=de] nav[data-l=de],html.js[data-lang=fr] nav[data-l=fr],html.js[data-lang=es] nav[data-l=es]{display:flex!important}
+header nav{display:flex;flex-wrap:wrap;gap:0 20px}
 .langs{gap:0 14px!important;font-size:15px}
 
 /* art */
@@ -111,15 +110,17 @@ h3{font-size:clamp(30px,3.6vw,46px);line-height:1.08;font-weight:800;margin:0;te
 .row .print img,.row .print video{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 80%;border:0}
 .row figcaption{display:block;text-align:left;min-height:0;font-size:clamp(18px,1.8vw,24px);line-height:1.2;padding:12px 4px 16px}
 .tax{aspect-ratio:4/3;background:#fff6dc;border:3px dashed #c8b48a;display:grid;place-items:center;font:700 clamp(30px,3.8vw,56px)/1 "Pixelify Sans",Nunito,sans-serif;color:#e0263c}
-.room,.pics,#fan>*,.lair i{will-change:transform}.year{overflow:clip}
+.room,.pics,#fan>*{will-change:transform}.away *{animation-play-state:paused!important}.year{overflow:clip}
 #walker{position:fixed;z-index:20;left:0;bottom:4px;--s:2;pointer-events:none;opacity:0;transition:opacity .3s;animation:none;background-position-y:calc(var(--f,0)*33.333%)}
 @media(max-width:760px){.step,.step.flip{grid-template-columns:minmax(0,1fr);gap:26px}.step.flip .say{order:0}.home .in{padding-bottom:210px}}
 .soon{align-self:center}
+.ask{background:#fff6dc}.ask .in{padding-block:clamp(48px,7vw,84px)}.ask dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(24px,4vw,56px);margin-top:30px}.ask dt{font-weight:800;font-size:23px;line-height:1.2;text-wrap:balance}.ask dd{margin:10px 0 0}
+@media(max-width:900px){.ask dl{grid-template-columns:minmax(0,1fr)}}
 /* phones: two clips stand side by side and are swiped, the next one peeks in */
 @media(max-width:760px){#walker{display:none}#print{width:196px;margin-right:-98px;bottom:92px;padding:8px 8px 12px}#print figcaption{font-size:16px;line-height:1.2;padding-top:6px}
-.step{margin-top:54px}.pics.two,.step.pair{display:flex;align-items:flex-start;gap:16px;margin-inline:-20px;padding:8px 20px 24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:20px;scrollbar-width:none}
+.row{gap:34px}.step{margin-top:54px}.pics.two,.step.pair{display:flex;align-items:flex-start;gap:40px;margin-inline:-20px;padding:8px 20px 24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:20px;scrollbar-width:none}
 .pics.two::-webkit-scrollbar,.step.pair::-webkit-scrollbar{display:none}
-.pics.two .clip,.pair figure{flex:none;width:min(78vw,340px);scroll-snap-align:start}.step.pair{margin-top:40px}.pair figcaption{margin-top:20px}.home .stand{left:auto;right:10px}}
+.pics.two .clip,.pair figure{flex:none;width:min(74vw,330px);scroll-snap-align:start}.step.pair{margin-top:40px}.pair figcaption{margin-top:20px}.home .stand{left:auto;right:10px}}
 @media(max-width:360px){.top h1{font-size:25px}.bye{--s:1}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 @media print{header,footer,.shore{display:none}}
