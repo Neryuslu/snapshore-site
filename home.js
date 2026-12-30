@@ -29,7 +29,7 @@ function frame() {
   if (!calm) {
     const off = rows[0].parentNode.getBoundingClientRect(), k = part(-off.top, -H, off.height);
     rows.forEach(r => { const a = W * .08, b = W * .92 - r.scrollWidth, t = r.dataset.dir > 0 ? k : 1 - k; r.style.transform = `translateX(${mix(a, b, t)}px)`; });
-    sides.forEach(e => { const r = e.parentNode.classList.contains('step') ? e.parentNode.getBoundingClientRect() : e.getBoundingClientRect(), q = part(r.top, H * .45, H), d = +e.dataset.from; e.style.transform = `translateX(${d * q * Math.min(W * .16, 200)}px) rotate(${d * q * 5}deg)`; });
+    sides.forEach(e => { if (W <= 760 && e.matches('.two,.pair')) return void (e.style.transform = ''); /* swiped with a finger there */ const r = e.parentNode.classList.contains('step') ? e.parentNode.getBoundingClientRect() : e.getBoundingClientRect(), q = part(r.top, H * .45, H), d = +e.dataset.from; e.style.transform = `translateX(${d * q * Math.min(W * .16, 200)}px) rotate(${d * q * 5}deg)`; });
     const h = room.parentNode.getBoundingClientRect(); room.style.transform = `translateX(${mix(90, -90, part(-h.top, -H, h.height))}px)`;
     const f = fan[0].parentNode.getBoundingClientRect(), o = part(f.top, H * .4, H * 1.05); fan.forEach((e, i) => { const c = W > 760 ? i - 1.5 : i % 2 - .5; e.style.transform = `translate(${-c * o * 62}%,${Math.abs(c) * o * 26}px) rotate(${mix([-1.8, 1.6, -1.4, 1.5][i], c * 9, o)}deg)`; });
   }

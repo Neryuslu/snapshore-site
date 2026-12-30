@@ -113,8 +113,13 @@ h3{font-size:clamp(30px,3.6vw,46px);line-height:1.08;font-weight:800;margin:0;te
 .tax{aspect-ratio:4/3;background:#fff6dc;border:3px dashed #c8b48a;display:grid;place-items:center;font:700 clamp(30px,3.8vw,56px)/1 "Pixelify Sans",Nunito,sans-serif;color:#e0263c}
 .room,.pics,#fan>*,.lair i{will-change:transform}.year{overflow:clip}
 #walker{position:fixed;z-index:20;left:0;bottom:4px;--s:2;pointer-events:none;opacity:0;transition:opacity .3s;animation:none;background-position-y:calc(var(--f,0)*33.333%)}
-@media(max-width:760px){.step,.step.flip{grid-template-columns:minmax(0,1fr);gap:26px}.step.flip .say{order:0}.pics.two{gap:22px}.step.pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.pair .clip{border-width:3px;border-radius:12px}#walker{--s:1.5}.home .in{padding-bottom:210px}}
+@media(max-width:760px){.step,.step.flip{grid-template-columns:minmax(0,1fr);gap:26px}.step.flip .say{order:0}.home .in{padding-bottom:210px}}
 .soon{align-self:center}
-@media(max-width:760px){#walker{display:none}.pics.two{grid-template-columns:minmax(0,1fr)}.pics.two .clip+.clip{width:72%;justify-self:end}}
+/* phones: two clips stand side by side and are swiped, the next one peeks in */
+@media(max-width:760px){#walker{display:none}#print{width:196px;margin-right:-98px;bottom:92px;padding:8px 8px 12px}#print figcaption{font-size:16px;line-height:1.2;padding-top:6px}
+.step{margin-top:54px}.pics.two,.step.pair{display:flex;align-items:flex-start;gap:16px;margin-inline:-20px;padding:8px 20px 24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:20px;scrollbar-width:none}
+.pics.two::-webkit-scrollbar,.step.pair::-webkit-scrollbar{display:none}
+.pics.two .clip,.pair figure{flex:none;width:min(78vw,340px);scroll-snap-align:start}.step.pair{margin-top:40px}.pair figcaption{margin-top:20px}.home .stand{left:auto;right:10px}}
+@media(max-width:360px){.top h1{font-size:25px}.bye{--s:1}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 @media print{header,footer,.shore{display:none}}
