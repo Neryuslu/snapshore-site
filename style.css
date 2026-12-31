@@ -101,13 +101,10 @@ h3{font-size:clamp(30px,3.6vw,46px);line-height:1.08;font-weight:800;margin:0;te
 .work{background:#ffc94d}.work .in{padding-block:clamp(56px,8vw,100px)}.head{text-align:center}.head p{margin-inline:auto}
 .step{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px clamp(28px,5vw,80px);align-items:center;margin-top:clamp(48px,7vw,96px)}
 .step.flip{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}.step.flip .say{order:2}
-.pics{display:grid;justify-items:center;will-change:transform}.pics>.clip{max-width:540px}.pics.two{grid-template-columns:repeat(2,minmax(0,290px));justify-content:center;gap:clamp(36px,5vw,64px)}
-.step.wide{grid-template-columns:minmax(0,1fr);gap:36px}.step.wide .say{text-align:center}.step.wide .say p{margin-inline:auto}
-.phone{position:relative;width:100%;max-width:290px;aspect-ratio:393/852;border:7px solid #17100c;border-radius:42px;background:#17100c;box-shadow:0 0 0 5px #e0913f,0 0 0 9px #17100c,0 18px 0 6px #17100c30}
-.phone video{width:100%;height:100%;object-fit:cover;border-radius:35px}.phone::after{content:"";position:absolute;left:35%;right:35%;top:1.5%;height:3.3%;border-radius:99px;background:#000}
-.pics.three{grid-template-columns:repeat(3,minmax(0,290px));justify-content:center;gap:28px clamp(36px,6vw,90px)}.pics figure{margin:0;width:100%}.pics figcaption{font-weight:800;font-size:clamp(18px,2vw,25px);text-align:center;margin-top:34px;line-height:1.25}
-.town{background:#8ed65f}.town .in{padding-block:clamp(56px,8vw,100px)}.town .step{margin-top:0}
+.pics{display:grid;justify-items:center;will-change:transform}.pics>.clip{max-width:540px}.pics.two{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:34px;align-items:center}
+.step.pair{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin-inline:auto;gap:28px 48px;align-items:end}.pair figure{margin:0}.pair figcaption{font-weight:800;font-size:clamp(18px,2vw,25px);text-align:center;margin-top:26px;line-height:1.25}
 
+.town{background:#8ed65f}.town .clip{aspect-ratio:3/4;max-width:420px;justify-self:center}
 .off{background:#ff6a4d;padding:clamp(56px,8vw,100px) 0;overflow:hidden}.off h2{padding:0 max(24px,calc(50vw - 612px));margin-bottom:26px}
 .row{display:flex;gap:26px;width:max-content;padding:16px 0;will-change:transform}
 .row .print{flex:none;width:clamp(230px,27vw,390px);border:0;padding:12px 12px 0;box-shadow:0 9px 0 #17100c33}.row .print:nth-child(odd){transform:rotate(-2deg)}.row .print:nth-child(even){transform:rotate(1.6deg)}
@@ -122,9 +119,9 @@ h3{font-size:clamp(30px,3.6vw,46px);line-height:1.08;font-weight:800;margin:0;te
 @media(max-width:900px){.ask dl{grid-template-columns:minmax(0,1fr)}}
 /* phones: two clips stand side by side and are swiped, the next one peeks in */
 @media(max-width:760px){#walker{display:none}#print{width:196px;margin-right:-98px;bottom:92px;padding:8px 8px 12px}#print figcaption{font-size:16px;line-height:1.2;padding-top:6px}
-.row{gap:34px}.step{margin-top:54px}.pics.two,.pics.three{display:flex;justify-content:flex-start;align-items:flex-start;gap:40px;margin-inline:-20px;padding:8px 20px 24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:20px;scrollbar-width:none}
-.pics.two::-webkit-scrollbar,.pics.three::-webkit-scrollbar{display:none}
-.pics.two .phone,.pics.three figure{flex:none;width:min(66vw,290px);scroll-snap-align:start}.pics>.phone{max-width:min(72vw,290px)}.town .step{margin-top:0}.home .stand{left:auto;right:10px}}
+.row{gap:34px}.step{margin-top:54px}.pics.two,.step.pair{display:flex;align-items:flex-start;gap:40px;margin-inline:-20px;padding:8px 20px 24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:20px;scrollbar-width:none}
+.pics.two::-webkit-scrollbar,.step.pair::-webkit-scrollbar{display:none}
+.pics.two .clip,.pair figure{flex:none;width:min(74vw,330px);scroll-snap-align:start}.step.pair{margin-top:40px}.pair figcaption{margin-top:20px}.home .stand{left:auto;right:10px}}
 @media(max-width:360px){.top h1{font-size:25px}.bye{--s:1}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 @media print{header,footer,.shore{display:none}}
