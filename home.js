@@ -30,7 +30,7 @@ function measure() {
   const old = new Map(things.map(x => [x.e, x.k])), add = (e, box, at, draw) => things.push({ e, y: top(box), h: box.offsetHeight, fresh: true, at, draw, k: old.get(e) }); things = [];
   if (!calm) {
     rows.forEach(e => { const a = W * .08, b = W * .92 - e.scrollWidth, d = e.dataset.dir > 0; add(e, e.parentNode, (y, h) => part(-y, -H, h), k => `translate3d(${mix(a, b, d ? k : 1 - k)}px,0,0)`); });
-    sides.forEach(e => { if (W <= 760 && e.matches('.two')) { e.style.transform = ''; return; } // swiped with a finger there
+    sides.forEach(e => { if (W <= 760 && e.matches('.two,.pair')) { e.style.transform = ''; return; } // swiped with a finger there
       const d = +e.dataset.from * Math.min(W * .16, 200), g = e.dataset.from * 5; add(e, e.parentNode.classList.contains('step') ? e.parentNode : e, y => part(y, H * .45, H), k => k ? `translate3d(${d * k}px,0,0) rotate(${g * k}deg)` : 'translate3d(0,0,0)'); });
     add(room, room.parentNode, (y, h) => part(-y, -H, h), k => `translate3d(${mix(90, -90, k)}px,0,0)`);
     fan.forEach((e, i) => { const c = W > 760 ? i - 1.5 : i % 2 - .5, g = [-1.8, 1.6, -1.4, 1.5][i]; add(e, e.parentNode, y => part(y, H * .4, H * 1.05), k => `translate3d(${-c * k * 62}%,${Math.abs(c) * k * 26}px,0) rotate(${mix(g, c * 9, k)}deg)`); });
